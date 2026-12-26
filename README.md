@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# LoomCustomerInsightMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Textile B2B customer-revenue intelligence that unifies purchase, negotiation, complaint, quality, and interaction history to explain account health and support customer retention and growth decisions.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Textile manufacturers build long-running B2B customer relationships around repeat orders, negotiated commercial terms, product and quality expectations, and ongoing account interactions. Important signals about customer health and future business may be spread across sales, order, quality, complaint, and communication records.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+LoomCustomerInsightMesh is an exploratory textile-manufacturing customer-intelligence concept for bringing this evidence together so commercial teams can understand account context and make better-informed retention and growth decisions.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Unified account context:** relate purchase/order history, negotiations, complaints, quality records, and customer interactions.
+- **Account-health evidence:** explain account conditions using traceable commercial and operational evidence.
+- **Revenue context:** help teams understand account-level purchase and revenue patterns over time.
+- **Retention support:** surface evidence that may warrant account-manager attention.
+- **Growth support:** help identify customer needs and commercial opportunities for human review.
+- **Evidence traceability:** preserve the source, time, and context behind account-health explanations.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that account-health accuracy, retention improvement, revenue growth, or commercial outcomes have been validated.
+
+## Product boundaries still to validate
+
+The concept is specific to textile-manufacturing B2B customer relationships. It is not a generic CRM replacement, unrestricted sales-automation platform, or sales-conversation intelligence product limited to call analysis.
+
+Account-health explanations are evidence-based decision support, not objective truth or automatic customer actions. Commercial teams remain responsible for interpreting the evidence and deciding how to engage an account.
+
+The initial textile segment, customer profile, account workflow, data rights, and ownership of commercial decisions remain open for discovery.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No account-health scoring method, model, provider, data model, CRM integration, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not LoomCustomerInsightMesh product functionality.
 
 ## Why this exists
 
